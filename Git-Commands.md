@@ -28,7 +28,7 @@ Welcome to the Git commands reference.
 * git status  know the status
 * git add <file name> add a file
 * git add <file name> <file name>   Add multiple files
-* git all -all  Add all updated files
+* git add -all  Add all updated files
 
 
 
