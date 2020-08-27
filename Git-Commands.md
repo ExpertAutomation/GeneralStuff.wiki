@@ -1,5 +1,40 @@
 Welcome to the Git commands reference. 
 
+* git clone <url> - Download from existing repo
+* git show <commit> <file> - show file changes for commit
+* git log - Show change history
+* git diff commit 1 commit 2 - List changes between 2 commits
+* git command --help - get git help
+* git fetch - Get last changes from remote
+* git pull - Update local repo to newest commit
+* git pull origin <branch name> - pull changes from remote repo
+* git stash - Stash changes
+* git stash clear - Remove all stashed entries
+* git merge <branch name> - Merge branch in to active branch
+* git checkout <branch name> - Switch to branch
+* git checkout -b <branch name> - Create a new branch and switch
+* git checkout -b <branch name> origin/<branch name> - clone remote branch and switch
+* git checkout -       -switch to last branch checked out
+* git branch   - list branches
+* git branch -av list all branches local and remote
+* git branch -d <branch name> Delete branch
+* git push origin -delete <branch name> Delete a remote branch
+* git clone <file name> clone a file
+* git push -u origin master  Push from remote repo
+* git commit -m "message"  Commit changes
+* git tag <tag name> Tag the current commit
+* git rm -f <file name>  Remove a file
+* git init Initialize your git repo
+* git status  know the status
+* git add <file name> add a file
+* git add <file name> <file name>   Add multiple files
+* git all -all  Add all updated files
+
+
+
+
+
+
 
 Tell Git who you are	Configure the author name and email address to be used with your commits.
 Note that Git strips some characters (for example trailing periods) from user.name.
