@@ -31,11 +31,6 @@ Welcome to the Git commands reference.
 * git add -all  Add all updated files
 
 
-
-
-
-
-
 Tell Git who you are	Configure the author name and email address to be used with your commits.
 Note that Git strips some characters (for example trailing periods) from user.name.
 
